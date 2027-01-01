@@ -54,9 +54,8 @@ The dashboard makes it possible to identify:
 - Monthly revenue patterns.
 - Product categories with the highest revenue contributions.
 - Regional differences in sales performance.
+- 
 ### Conclusion
-## Conclusion
-
 This project provided valuable insights into the business's sales performance. Retail generated slightly more revenue than online sales, while clothing was the top-performing product category. Based on these findings, the business should strengthen its retail sales strategy, maintain sufficient stock of high-performing clothing products, and investigate opportunities to improve online sales. These insights can help the business allocate resources more effectively and make informed decisions to increase revenue.
 
 
